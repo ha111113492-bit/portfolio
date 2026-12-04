@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Văn Quân — Portfolio</title>
+    <meta name="description" content="Portfolio của Nguyễn Văn Quân — sinh viên Công nghệ thông tin, Trường Kỹ thuật và Công nghệ, Đại học Vinh.">
+    <meta name="author" content="Nguyễn Văn Quân">
+    <meta property="og:title" content="Nguyễn Văn Quân — Portfolio">
+    <meta property="og:description" content="Sinh viên Công nghệ thông tin, Đại học Vinh. Phát triển Web, cơ sở dữ liệu, cấu trúc dữ liệu & giải thuật.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+    <div class="container">
+        <header class="site-header">
+            <a href="#" class="logo">Nguyễn Văn Quân</a>
+            <div class="header-right">
+                <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+                    <a href="#about">Giới thiệu</a>
+                    <a href="#education">Học tập</a>
+                    <a href="#courses">Học phần</a>
+                    <a href="#projects">Dự án</a>
+                </nav>
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Chuyển giao diện sáng/tối">☾</button>
+                <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            </div>
+        </header>
+
+        <main id="main">
+            <!-- Mở đầu -->
+            <div class="hero">
+                <div>
+                    <div class="hero-meta">Trường Kỹ thuật và Công nghệ — Đại học Vinh</div>
+                    <h1>Nguyễn Văn Quân</h1>
+                    <p>
+                        Sinh viên ngành Công nghệ thông tin. Tập trung vào phát triển ứng dụng Web, thiết kế cơ sở dữ liệu và rèn luyện tư duy cấu trúc dữ liệu &amp; giải thuật.
+                    </p>
+                </div>
+                <img class="avatar" src="assets/images/avatar.svg" alt="Ảnh đại diện Nguyễn Văn Quân" width="120" height="120">
+            </div>
+
+            <!-- Giới thiệu -->
+            <section id="about" class="about reveal">
+                <div class="sec-label">Giới thiệu</div>
+                <p>
+                    Mình học lập trình bằng cách tự xây dựng các sản phẩm thực tế từ kiến thức trên giảng đường, chú trọng cấu trúc mã nguồn rõ ràng, dữ liệu mạch lạc và trải nghiệm người dùng đơn giản, hiệu quả.
+                </p>
+                <div class="tags">
+                    <span class="tag">HTML / CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">C / C++</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">Git</span>
+                </div>
+            </section>
+
+            <!-- Học vấn -->
+            <section id="education" class="reveal">
+                <div class="sec-label">Quá trình học tập</div>
+
+                <div class="edu-item">
+                    <div class="edu-head">
+                        <h3>Đại học Vinh</h3>
+                        <span class="edu-year">2025 — Hiện tại</span>
+                    </div>
+                    <div class="edu-sub">Trường Kỹ thuật và Công nghệ — Ngành Công nghệ thông tin</div>
+                    <p>Học tập kiến thức chuyên ngành và thực hành qua các bài tập lớn về lập trình web, cơ sở dữ liệu và giải thuật.</p>
+                </div>
+
+                <div class="edu-item">
+                    <div class="edu-head">
+                        <h3>THPT Yên Thành 2</h3>
+                        <span class="edu-year">2022 — 2025</span>
+                    </div>
+                    <div class="edu-sub">Trung học phổ thông</div>
+                    <p>Hoàn thành chương trình phổ thông, xây dựng nền tảng tư duy logic và định hướng theo đuổi lĩnh vực Công nghệ thông tin.</p>
+                </div>
+            </section>
+
+            <!-- Học phần -->
+            <section id="courses" class="reveal">
+                <div class="sec-label">Học phần trọng tâm</div>
+
+                <div class="course-item">
+                    <h3>Lập trình Web</h3>
+                    <p>Xây dựng giao diện người dùng chuẩn Responsive và xử lý tương tác bằng HTML, CSS, JavaScript.</p>
+                </div>
+
+                <div class="course-item">
+                    <h3>Cơ sở dữ liệu</h3>
+                    <p>Thiết kế mô hình thực thể liên kết (ERD), chuẩn hóa dữ liệu quan hệ và truy vấn SQL.</p>
+                </div>
+
+                <div class="course-item">
+                    <h3>Cấu trúc dữ liệu &amp; Giải thuật</h3>
+                    <p>Cài đặt mảng, danh sách liên kết, cây, đồ thị và các thuật toán tìm kiếm, sắp xếp bằng C/C++.</p>
+                </div>
+            </section>
+
+            <!-- Dự án -->
+            <section id="projects" class="reveal">
+                <div class="sec-label">Dự án của tôi</div>
+
+                <div class="project-box">
+                    <h3>Website Bán hàng &amp; Cho thuê sản phẩm</h3>
+                    <p>
+                        Nền tảng thương mại điện tử tích hợp song song hai mô hình mua bán và cho thuê sản phẩm. Hỗ trợ danh mục sản phẩm, tìm kiếm lọc thông minh, giỏ hàng, tính phí thuê theo thời gian và quản lý đơn hàng.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            © <span id="year">2026</span> Nguyễn Văn Quân — Trường Kỹ thuật và Công nghệ, Đại học Vinh.
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
